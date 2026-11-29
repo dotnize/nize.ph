@@ -34,10 +34,10 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/compiler-rs": "0.5.3",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "husky": "9.1.7",
-    "lint-staged": "17.6.1",
-    "oxfmt": "0.79.0",
+    "lint-staged": "17.6.3",
+    "oxfmt": "0.80.0",
     "schema-dts": "2.1.0",
     "typescript": "6.0.3"
   },
@@ -47,5 +47,5 @@
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.23.0"
 }
